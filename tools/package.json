@@ -1,0 +1,14 @@
+{
+  "name": "lanternwood-tales-tools",
+  "private": true,
+  "type": "module",
+  "description": "Asset exporter and catalog builder for Lanternwood Tales (runs the real game in headless Chromium)",
+  "scripts": {
+    "export": "node export_assets.mjs ../assets",
+    "catalog": "node make_catalog.mjs ../assets"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "puppeteer-core": "^26.3.0"
+  }
+}

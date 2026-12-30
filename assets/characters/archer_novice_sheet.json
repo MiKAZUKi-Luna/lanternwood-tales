@@ -1,0 +1,73 @@
+{
+ "cell": [
+  270,
+  230
+ ],
+ "origin": [
+  100,
+  204
+ ],
+ "scale": 2,
+ "rows": {
+  "stand": {
+   "row": 0,
+   "frames": 4
+  },
+  "walk": {
+   "row": 1,
+   "frames": 6
+  },
+  "jump": {
+   "row": 2,
+   "frames": 1
+  },
+  "crouch": {
+   "row": 3,
+   "frames": 1
+  },
+  "climb": {
+   "row": 4,
+   "frames": 4
+  },
+  "hurt": {
+   "row": 5,
+   "frames": 1
+  },
+  "attack_swing": {
+   "row": 6,
+   "frames": 5
+  },
+  "attack_smash": {
+   "row": 7,
+   "frames": 5
+  },
+  "attack_spin": {
+   "row": 8,
+   "frames": 5
+  },
+  "attack_stab": {
+   "row": 9,
+   "frames": 5
+  },
+  "attack_cast": {
+   "row": 10,
+   "frames": 5
+  },
+  "attack_shoot": {
+   "row": 11,
+   "frames": 5
+  },
+  "attack_throw": {
+   "row": 12,
+   "frames": 5
+  },
+  "attack_dash": {
+   "row": 13,
+   "frames": 5
+  },
+  "attack_plain": {
+   "row": 14,
+   "frames": 5
+  }
+ }
+}

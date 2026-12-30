@@ -1,0 +1,44 @@
+[
+ {
+  "n": "Wooden",
+  "c": "#b98a4f",
+  "lv": 1,
+  "price": 40
+ },
+ {
+  "n": "Iron",
+  "c": "#b5c0cc",
+  "lv": 8,
+  "price": 260
+ },
+ {
+  "n": "Moonsteel",
+  "c": "#7fb6ff",
+  "lv": 16,
+  "price": 1100
+ },
+ {
+  "n": "Crimson",
+  "c": "#e0565f",
+  "lv": 24,
+  "price": 3600
+ },
+ {
+  "n": "Sunforged",
+  "c": "#ffcc4a",
+  "lv": 32,
+  "price": 10000
+ },
+ {
+  "n": "Starforged",
+  "c": "#b48cff",
+  "lv": 40,
+  "price": 28000
+ },
+ {
+  "n": "Eclipse",
+  "c": "#ff6ad0",
+  "lv": 50,
+  "price": 70000
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "cell": [
+  130,
+  134
+ ],
+ "origin": [
+  65,
+  109.88
+ ],
+ "rows": {
+  "idle": {
+   "row": 0,
+   "frames": 4
+  },
+  "move": {
+   "row": 1,
+   "frames": 4
+  },
+  "hurt": {
+   "row": 2,
+   "frames": 1
+  }
+ },
+ "name": "Pebblin",
+ "level": 22,
+ "kind": "walker"
+}

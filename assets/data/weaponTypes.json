@@ -1,0 +1,33 @@
+{
+ "stick": {
+  "name": "Stick",
+  "range": 54,
+  "job": "beginner"
+ },
+ "sword": {
+  "name": "Sword",
+  "range": 59,
+  "job": "warrior"
+ },
+ "staff": {
+  "name": "Staff",
+  "range": 520,
+  "job": "mage",
+  "mag": true
+ },
+ "bow": {
+  "name": "Bow",
+  "range": 620,
+  "job": "archer"
+ },
+ "claw": {
+  "name": "Claws",
+  "range": 520,
+  "job": "thief"
+ },
+ "scythe": {
+  "name": "Scythe",
+  "range": 84,
+  "job": "devil"
+ }
+}

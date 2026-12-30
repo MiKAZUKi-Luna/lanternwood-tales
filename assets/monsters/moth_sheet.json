@@ -1,0 +1,27 @@
+{
+ "cell": [
+  130,
+  130
+ ],
+ "origin": [
+  65,
+  78
+ ],
+ "rows": {
+  "idle": {
+   "row": 0,
+   "frames": 4
+  },
+  "move": {
+   "row": 1,
+   "frames": 4
+  },
+  "hurt": {
+   "row": 2,
+   "frames": 1
+  }
+ },
+ "name": "Fluttermoth",
+ "level": 12,
+ "kind": "flyer"
+}

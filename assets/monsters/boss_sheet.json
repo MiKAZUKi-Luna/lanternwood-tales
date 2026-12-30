@@ -1,0 +1,39 @@
+{
+ "cell": [
+  304,
+  420
+ ],
+ "origin": [
+  152,
+  344.4
+ ],
+ "rows": {
+  "idle": {
+   "row": 0,
+   "frames": 4
+  },
+  "move": {
+   "row": 1,
+   "frames": 4
+  },
+  "hurt": {
+   "row": 2,
+   "frames": 1
+  },
+  "arms_up": {
+   "row": 3,
+   "frames": 1
+  },
+  "charge": {
+   "row": 4,
+   "frames": 2
+  },
+  "rage": {
+   "row": 5,
+   "frames": 2
+  }
+ },
+ "name": "Elder Stumpgrom",
+ "level": 30,
+ "kind": "boss"
+}

@@ -1,0 +1,13 @@
+# Keep scripts LF so build.sh works on Windows checkouts too
+* text=auto
+*.sh text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.png binary
+*.jpg binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.pdf binary

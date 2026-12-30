@@ -1,0 +1,27 @@
+{
+ "cell": [
+  130,
+  147
+ ],
+ "origin": [
+  65,
+  120.53999999999999
+ ],
+ "rows": {
+  "idle": {
+   "row": 0,
+   "frames": 4
+  },
+  "move": {
+   "row": 1,
+   "frames": 4
+  },
+  "hurt": {
+   "row": 2,
+   "frames": 1
+  }
+ },
+ "name": "Training Dummy",
+ "level": 1,
+ "kind": "dummy"
+}

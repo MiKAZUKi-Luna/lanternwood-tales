@@ -1,0 +1,27 @@
+{
+ "cell": [
+  133,
+  130
+ ],
+ "origin": [
+  66.5,
+  106.6
+ ],
+ "rows": {
+  "idle": {
+   "row": 0,
+   "frames": 4
+  },
+  "move": {
+   "row": 1,
+   "frames": 4
+  },
+  "hurt": {
+   "row": 2,
+   "frames": 1
+  }
+ },
+ "name": "Thornboar",
+ "level": 15,
+ "kind": "walker"
+}

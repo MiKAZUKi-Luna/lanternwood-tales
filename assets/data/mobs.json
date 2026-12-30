@@ -1,0 +1,433 @@
+{
+ "dummy": {
+  "id": "dummy",
+  "name": "Training Dummy",
+  "lv": 1,
+  "hp": 99999,
+  "atk": 0,
+  "def": 0,
+  "exp": 0,
+  "w": 44,
+  "h": 70,
+  "kind": "dummy",
+  "speed": 0,
+  "meso": [
+   0,
+   0
+  ],
+  "drops": []
+ },
+ "snail": {
+  "id": "snail",
+  "name": "Pip Snail",
+  "lv": 1,
+  "hp": 16,
+  "atk": 4,
+  "def": 0,
+  "exp": 3,
+  "w": 36,
+  "h": 28,
+  "kind": "walker",
+  "speed": 24,
+  "meso": [
+   3,
+   8
+  ],
+  "drops": [
+   [
+    "snail_shell",
+    0.5
+   ],
+   [
+    "potion_r",
+    0.1
+   ],
+   [
+    "equip",
+    0.04
+   ],
+   [
+    "scroll",
+    0.02
+   ]
+  ]
+ },
+ "gelly": {
+  "id": "gelly",
+  "name": "Gelly",
+  "lv": 3,
+  "hp": 40,
+  "atk": 7,
+  "def": 1,
+  "exp": 6,
+  "w": 38,
+  "h": 32,
+  "kind": "hopper",
+  "speed": 60,
+  "meso": [
+   6,
+   14
+  ],
+  "drops": [
+   [
+    "gel_drop",
+    0.5
+   ],
+   [
+    "potion_r",
+    0.1
+   ],
+   [
+    "potion_b",
+    0.06
+   ],
+   [
+    "equip",
+    0.05
+   ],
+   [
+    "scroll",
+    0.025
+   ]
+  ]
+ },
+ "sprout": {
+  "id": "sprout",
+  "name": "Sproutling",
+  "lv": 5,
+  "hp": 82,
+  "atk": 12,
+  "def": 3,
+  "exp": 15,
+  "w": 36,
+  "h": 42,
+  "kind": "walker",
+  "speed": 48,
+  "aggro": 240,
+  "meso": [
+   10,
+   24
+  ],
+  "drops": [
+   [
+    "sprout_leaf",
+    0.5
+   ],
+   [
+    "potion_r",
+    0.12
+   ],
+   [
+    "potion_b",
+    0.08
+   ],
+   [
+    "equip",
+    0.06
+   ],
+   [
+    "scroll",
+    0.03
+   ]
+  ]
+ },
+ "stump": {
+  "id": "stump",
+  "name": "Stumpkin",
+  "lv": 10,
+  "hp": 260,
+  "atk": 28,
+  "def": 8,
+  "exp": 42,
+  "w": 54,
+  "h": 58,
+  "kind": "walker",
+  "speed": 42,
+  "aggro": 260,
+  "meso": [
+   25,
+   55
+  ],
+  "drops": [
+   [
+    "stump_bark",
+    0.5
+   ],
+   [
+    "potion_o",
+    0.12
+   ],
+   [
+    "potion_b",
+    0.1
+   ],
+   [
+    "equip",
+    0.07
+   ],
+   [
+    "scroll",
+    0.035
+   ]
+  ]
+ },
+ "moth": {
+  "id": "moth",
+  "name": "Fluttermoth",
+  "lv": 12,
+  "hp": 300,
+  "atk": 32,
+  "def": 5,
+  "exp": 50,
+  "w": 50,
+  "h": 42,
+  "kind": "flyer",
+  "speed": 70,
+  "meso": [
+   30,
+   60
+  ],
+  "drops": [
+   [
+    "moth_dust",
+    0.5
+   ],
+   [
+    "potion_o",
+    0.12
+   ],
+   [
+    "potion_m",
+    0.08
+   ],
+   [
+    "equip",
+    0.07
+   ],
+   [
+    "scroll",
+    0.035
+   ]
+  ]
+ },
+ "boar": {
+  "id": "boar",
+  "name": "Thornboar",
+  "lv": 15,
+  "hp": 480,
+  "atk": 42,
+  "def": 14,
+  "exp": 78,
+  "w": 70,
+  "h": 48,
+  "kind": "walker",
+  "speed": 54,
+  "aggro": 300,
+  "charge": 130,
+  "meso": [
+   45,
+   90
+  ],
+  "drops": [
+   [
+    "boar_tusk",
+    0.5
+   ],
+   [
+    "potion_o",
+    0.15
+   ],
+   [
+    "potion_m",
+    0.1
+   ],
+   [
+    "equip",
+    0.08
+   ],
+   [
+    "scroll",
+    0.04
+   ]
+  ]
+ },
+ "bat": {
+  "id": "bat",
+  "name": "Glowbat",
+  "lv": 20,
+  "hp": 760,
+  "atk": 64,
+  "def": 18,
+  "exp": 130,
+  "w": 48,
+  "h": 36,
+  "kind": "flyer",
+  "speed": 96,
+  "meso": [
+   70,
+   130
+  ],
+  "drops": [
+   [
+    "glow_wing",
+    0.5
+   ],
+   [
+    "potion_w",
+    0.1
+   ],
+   [
+    "potion_m",
+    0.12
+   ],
+   [
+    "equip",
+    0.08
+   ],
+   [
+    "scroll",
+    0.04
+   ],
+   [
+    "elixir",
+    0.02
+   ]
+  ]
+ },
+ "pebblin": {
+  "id": "pebblin",
+  "name": "Pebblin",
+  "lv": 22,
+  "hp": 1300,
+  "atk": 80,
+  "def": 36,
+  "exp": 180,
+  "w": 60,
+  "h": 64,
+  "kind": "walker",
+  "speed": 36,
+  "aggro": 200,
+  "meso": [
+   90,
+   160
+  ],
+  "drops": [
+   [
+    "crystal_shard",
+    0.5
+   ],
+   [
+    "potion_w",
+    0.12
+   ],
+   [
+    "potion_m",
+    0.12
+   ],
+   [
+    "equip",
+    0.09
+   ],
+   [
+    "scroll",
+    0.045
+   ],
+   [
+    "elixir",
+    0.02
+   ]
+  ]
+ },
+ "ember": {
+  "id": "ember",
+  "name": "Embersprite",
+  "lv": 25,
+  "hp": 1050,
+  "atk": 72,
+  "def": 24,
+  "exp": 215,
+  "w": 42,
+  "h": 50,
+  "kind": "flyer",
+  "speed": 60,
+  "shoot": true,
+  "meso": [
+   110,
+   190
+  ],
+  "drops": [
+   [
+    "ember_core",
+    0.5
+   ],
+   [
+    "potion_w",
+    0.14
+   ],
+   [
+    "potion_m",
+    0.12
+   ],
+   [
+    "equip",
+    0.09
+   ],
+   [
+    "scroll",
+    0.05
+   ],
+   [
+    "elixir",
+    0.03
+   ]
+  ]
+ },
+ "boss": {
+  "id": "boss",
+  "name": "Elder Stumpgrom",
+  "lv": 30,
+  "hp": 85000,
+  "atk": 150,
+  "def": 60,
+  "exp": 9000,
+  "w": 160,
+  "h": 200,
+  "kind": "boss",
+  "speed": 34,
+  "meso": [
+   3000,
+   5000
+  ],
+  "noKb": true,
+  "drops": [
+   [
+    "root_heart",
+    1
+   ],
+   [
+    "equip4",
+    1
+   ],
+   [
+    "equip4",
+    0.6
+   ],
+   [
+    "scroll",
+    1
+   ],
+   [
+    "scroll",
+    0.7
+   ],
+   [
+    "elixir",
+    1
+   ],
+   [
+    "potion_w",
+    1
+   ]
+  ]
+ }
+}

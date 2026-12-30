@@ -1,0 +1,718 @@
+{
+ "q_snail": {
+  "name": "Snail Trouble",
+  "npc": "fern",
+  "lv": 1,
+  "obj": [
+   {
+    "k": "kill",
+    "m": "snail",
+    "n": 6
+   }
+  ],
+  "rew": {
+   "exp": 30,
+   "mesos": 90,
+   "items": [
+    [
+     "potion_r",
+     5
+    ]
+   ]
+  },
+  "t": {
+   "start": "Welcome to Lanternwood, traveler! The Pip Snails in Mossy Meadow keep nibbling our crops. Could you thin out six of them? Head east through the portal.",
+   "prog": "Six Pip Snails, east of the village. Press Z to attack and Space to jump.",
+   "done": "Wonderful! The crops are safe. Here's something for your trouble."
+  }
+ },
+ "q_gel": {
+  "name": "Gooey Business",
+  "npc": "fern",
+  "lv": 3,
+  "pre": "q_snail",
+  "obj": [
+   {
+    "k": "item",
+    "i": "gel_drop",
+    "n": 8
+   }
+  ],
+  "rew": {
+   "exp": 110,
+   "mesos": 240,
+   "items": [
+    [
+     "potion_b",
+     5
+    ],
+    [
+     "scroll_w",
+     1
+    ]
+   ]
+  },
+  "t": {
+   "start": "Pim the shopkeeper needs Gel Drops for her famous jelly. Gellies hop around Mossy Meadow. Bring me eight drops.",
+   "prog": "Gel Drops come from Gellies. Eight, please.",
+   "done": "Fresh Gel Drops! Pim will be delighted. Take this scroll - it can power up a weapon."
+  }
+ },
+ "q_sprout": {
+  "name": "Taming the Sprouts",
+  "npc": "fern",
+  "lv": 5,
+  "pre": "q_gel",
+  "obj": [
+   {
+    "k": "kill",
+    "m": "sprout",
+    "n": 15
+   }
+  ],
+  "rew": {
+   "exp": 320,
+   "mesos": 600,
+   "items": [
+    [
+     "potion_o",
+     8
+    ],
+    [
+     "hat_1",
+     1
+    ]
+   ]
+  },
+  "t": {
+   "start": "Sproutlings have been getting bold. They chase travelers now! Defeat fifteen to calm them down. They gather on the higher ledges.",
+   "prog": "Fifteen Sproutlings. Use ropes (Up/Down) and ledges. Press Down + Space to hop off a ledge.",
+   "done": "The meadow is peaceful again. Take this cap - it suits an adventurer."
+  }
+ },
+ "q_shell": {
+  "name": "Shell Collector",
+  "npc": "pim",
+  "lv": 4,
+  "obj": [
+   {
+    "k": "item",
+    "i": "snail_shell",
+    "n": 12
+   }
+  ],
+  "rew": {
+   "exp": 160,
+   "mesos": 300,
+   "items": [
+    [
+     "potion_r",
+     6
+    ],
+    [
+     "potion_b",
+     3
+    ]
+   ]
+  },
+  "t": {
+   "start": "Hello there! Pip Snail shells make lovely ornaments and I can't keep them in stock. Could you bring me twelve?",
+   "prog": "Twelve Snail Shells, please. The snails roam the lower meadow.",
+   "done": "What shiny shells! They'll sell like hotcakes. Here's your pay."
+  }
+ },
+ "q_leaf": {
+  "name": "Leafy Remedies",
+  "npc": "fern",
+  "lv": 6,
+  "pre": "q_sprout",
+  "obj": [
+   {
+    "k": "item",
+    "i": "sprout_leaf",
+    "n": 12
+   }
+  ],
+  "rew": {
+   "exp": 420,
+   "mesos": 700,
+   "items": [
+    [
+     "potion_o",
+     6
+    ],
+    [
+     "scroll_a",
+     1
+    ]
+   ]
+  },
+  "t": {
+   "start": "My old knees need a Sproutling-leaf tonic. Bring me twelve Sprout Leaves and I will brew something to share with you.",
+   "prog": "Twelve Sprout Leaves from the Sproutlings on the high ledges.",
+   "done": "Wonderful! The tonic will be ready by dawn. Please take these for your trouble."
+  }
+ },
+ "q_gelmany": {
+  "name": "Jelly Overflow",
+  "npc": "pim",
+  "lv": 7,
+  "pre": "q_shell",
+  "obj": [
+   {
+    "k": "kill",
+    "m": "gelly",
+    "n": 20
+   }
+  ],
+  "rew": {
+   "exp": 480,
+   "mesos": 900,
+   "items": [
+    [
+     "potion_b",
+     8
+    ],
+    [
+     "scroll_w",
+     1
+    ]
+   ]
+  },
+  "t": {
+   "start": "The Gellies are multiplying faster than I can bottle them! Please defeat twenty of them before the meadow turns into a puddle.",
+   "prog": "Twenty Gellies. They hop around the whole meadow.",
+   "done": "The meadow is a lot less wobbly now. Thank you!"
+  }
+ },
+ "q_train": {
+  "name": "Rowan's Training",
+  "npc": "rowan",
+  "lv": 8,
+  "obj": [
+   {
+    "k": "kill",
+    "m": "sprout",
+    "n": 20
+   }
+  ],
+  "rew": {
+   "exp": 620,
+   "mesos": 1000,
+   "items": [
+    [
+     "potion_o",
+     8
+    ],
+    [
+     "hat_1",
+     1
+    ]
+   ]
+  },
+  "t": {
+   "start": "You are almost ready for a real path. Prove your stamina: defeat twenty Sproutlings in the meadow, and I will see you at Lv 10.",
+   "prog": "Twenty Sproutlings. Keep your guard up!",
+   "done": "Strong and steady. Lv 10 is near. Here is something for the road."
+  }
+ },
+ "q_bark": {
+  "name": "Bark and Bite",
+  "npc": "wren",
+  "lv": 10,
+  "obj": [
+   {
+    "k": "item",
+    "i": "stump_bark",
+    "n": 8
+   }
+  ],
+  "rew": {
+   "exp": 700,
+   "mesos": 1200,
+   "items": [
+    [
+     "potion_o",
+     10
+    ],
+    [
+     "scroll_a",
+     2
+    ]
+   ]
+  },
+  "t": {
+   "start": "The Whispering Grove is crawling with Stumpkins! Bring me eight pieces of Stump Bark and I'll make sure you're properly equipped.",
+   "prog": "Stump Bark drops from Stumpkins. Keep at it.",
+   "done": "Fine, sturdy bark. Here, a little something for the road."
+  }
+ },
+ "q_moth": {
+  "name": "Moths and Dust",
+  "npc": "wren",
+  "lv": 12,
+  "pre": "q_bark",
+  "obj": [
+   {
+    "k": "item",
+    "i": "moth_dust",
+    "n": 10
+   }
+  ],
+  "rew": {
+   "exp": 1100,
+   "mesos": 1800,
+   "items": [
+    [
+     "potion_m",
+     10
+    ],
+    [
+     "scroll_w",
+     2
+    ]
+   ]
+  },
+  "t": {
+   "start": "Fluttermoth dust makes the best dye! Collect ten Moth Dust. Those moths fly high, so bring something with reach.",
+   "prog": "Ten Moth Dust, please.",
+   "done": "Beautiful sparkle! Take these supplies."
+  }
+ },
+ "q_boar": {
+  "name": "Tusks and Thorns",
+  "npc": "wren",
+  "lv": 15,
+  "pre": "q_moth",
+  "obj": [
+   {
+    "k": "kill",
+    "m": "boar",
+    "n": 14
+   }
+  ],
+  "rew": {
+   "exp": 2000,
+   "mesos": 3000,
+   "items": [
+    [
+     "potion_w",
+     8
+    ],
+    [
+     "scroll_a",
+     3
+    ]
+   ]
+  },
+  "t": {
+   "start": "Thornboars charge anything that moves. Defeat fourteen to protect the trail to the Crystal Hollow.",
+   "prog": "Fourteen Thornboars. Watch for their charge!",
+   "done": "The trail is safer now. Thank you, hero."
+  }
+ },
+ "q_wing": {
+  "name": "Lights in the Dark",
+  "npc": "gus",
+  "lv": 20,
+  "obj": [
+   {
+    "k": "item",
+    "i": "glow_wing",
+    "n": 10
+   }
+  ],
+  "rew": {
+   "exp": 3600,
+   "mesos": 5000,
+   "items": [
+    [
+     "potion_w",
+     10
+    ],
+    [
+     "scroll_w10",
+     1
+    ]
+   ]
+  },
+  "t": {
+   "start": "These caves need light, and Glowbats are the only thing that glows down here. Bring me ten Glow Wings.",
+   "prog": "Glow Wings from Glowbats. They swoop fast!",
+   "done": "Ten bright wings. The mine will glow for weeks!"
+  }
+ },
+ "q_shard": {
+  "name": "Heart of the Hollow",
+  "npc": "gus",
+  "lv": 22,
+  "pre": "q_wing",
+  "obj": [
+   {
+    "k": "item",
+    "i": "crystal_shard",
+    "n": 8
+   }
+  ],
+  "rew": {
+   "exp": 5200,
+   "mesos": 7500,
+   "items": [
+    [
+     "elixir",
+     5
+    ],
+    [
+     "scroll_a",
+     4
+    ]
+   ]
+  },
+  "t": {
+   "start": "Pebblins carry crystal shards inside their bodies. Smash a few and bring me eight shards.",
+   "prog": "Eight Crystal Shards from Pebblins.",
+   "done": "Gorgeous shards. Here is your cut."
+  }
+ },
+ "q_rank_warrior": {
+  "name": "Trial of Steel",
+  "npc": "rowan",
+  "lv": 20,
+  "job": "warrior",
+  "obj": [
+   {
+    "k": "kill",
+    "m": "pebblin",
+    "n": 30
+   },
+   {
+    "k": "item",
+    "i": "crystal_shard",
+    "n": 5
+   }
+  ],
+  "rew": {
+   "exp": 4000,
+   "mesos": 12000,
+   "items": [
+    [
+     "elixir",
+     3
+    ],
+    [
+     "scroll_w",
+     2
+    ]
+   ],
+   "rank": true
+  },
+  "t": {
+   "start": "A true Champion breaks stone with a single blow. Defeat thirty Pebblins in Crystal Hollow and bring me five of the crystal shards they carry.",
+   "prog": "Thirty Pebblins and five Crystal Shards. Hit hard and do not back down.",
+   "done": "Stone, shattered. Your blade has earned its edge. Rise, Champion!"
+  }
+ },
+ "q_rank_mage": {
+  "name": "Trial of the Arcane",
+  "npc": "rowan",
+  "lv": 20,
+  "job": "mage",
+  "obj": [
+   {
+    "k": "item",
+    "i": "ember_core",
+    "n": 8
+   },
+   {
+    "k": "item",
+    "i": "moth_dust",
+    "n": 10
+   }
+  ],
+  "rew": {
+   "exp": 4000,
+   "mesos": 12000,
+   "items": [
+    [
+     "elixir",
+     3
+    ],
+    [
+     "scroll_w",
+     2
+    ]
+   ],
+   "rank": true
+  },
+  "t": {
+   "start": "An Archmage binds fire and starlight. Bring me eight Ember Cores from the Embersprites and ten Moth Dust from the Whispering Grove, and I will teach you to bind them.",
+   "prog": "Eight Ember Cores from Crystal Hollow and ten Moth Dust from the Grove.",
+   "done": "Fire and starlight, side by side. Your focus is complete. Rise, Archmage!"
+  }
+ },
+ "q_rank_archer": {
+  "name": "Trial of the Hunt",
+  "npc": "rowan",
+  "lv": 20,
+  "job": "archer",
+  "obj": [
+   {
+    "k": "kill",
+    "m": "bat",
+    "n": 25
+   },
+   {
+    "k": "item",
+    "i": "glow_wing",
+    "n": 10
+   }
+  ],
+  "rew": {
+   "exp": 4000,
+   "mesos": 12000,
+   "items": [
+    [
+     "elixir",
+     3
+    ],
+    [
+     "scroll_w",
+     2
+    ]
+   ],
+   "rank": true
+  },
+  "t": {
+   "start": "A Sharpshooter never misses what moves. Down twenty-five Glowbats in Crystal Hollow and bring back ten of their Glow Wings as proof of your aim.",
+   "prog": "Twenty-five Glowbats and ten Glow Wings. They swoop fast, lead your shots.",
+   "done": "Not one arrow wasted. Your aim is legend. Rise, Sharpshooter!"
+  }
+ },
+ "q_rank_thief": {
+  "name": "Trial of Shadows",
+  "npc": "rowan",
+  "lv": 20,
+  "job": "thief",
+  "obj": [
+   {
+    "k": "item",
+    "i": "boar_tusk",
+    "n": 8
+   },
+   {
+    "k": "item",
+    "i": "ember_core",
+    "n": 6
+   }
+  ],
+  "rew": {
+   "exp": 4000,
+   "mesos": 12000,
+   "items": [
+    [
+     "elixir",
+     3
+    ],
+    [
+     "scroll_w",
+     2
+    ]
+   ],
+   "rank": true
+  },
+  "t": {
+   "start": "A Shadow takes what others cannot. Lift eight Thornboar Tusks from the grove and six Ember Cores from the hollow without being caught. Do not get hit too often.",
+   "prog": "Eight Boar Tusks and six Ember Cores. Quick fingers, quicker feet.",
+   "done": "Not a trace left behind. The dark is yours. Rise, Shadow!"
+  }
+ },
+ "q_rank3_warrior": {
+  "name": "Trial of the Titan",
+  "npc": "rowan",
+  "lv": 40,
+  "job": "warrior",
+  "atRank": 2,
+  "obj": [
+   {
+    "k": "kill",
+    "m": "boss",
+    "n": 1
+   },
+   {
+    "k": "item",
+    "i": "crystal_shard",
+    "n": 15
+   }
+  ],
+  "rew": {
+   "exp": 30000,
+   "mesos": 40000,
+   "items": [
+    [
+     "elixir",
+     5
+    ],
+    [
+     "scroll_w10",
+     3
+    ]
+   ],
+   "rank": true
+  },
+  "t": {
+   "start": "A Warlord stands where mountains kneel. Defeat Elder Stumpgrom once more and bring me fifteen Crystal Shards. Then you will command the field.",
+   "prog": "Elder Stumpgrom and fifteen Crystal Shards. A Warlord does not retreat.",
+   "done": "The Elder fell and the stones are yours. Rise, Warlord!"
+  }
+ },
+ "q_rank3_mage": {
+  "name": "Trial of the Sage",
+  "npc": "rowan",
+  "lv": 40,
+  "job": "mage",
+  "atRank": 2,
+  "obj": [
+   {
+    "k": "kill",
+    "m": "boss",
+    "n": 1
+   },
+   {
+    "k": "item",
+    "i": "ember_core",
+    "n": 15
+   }
+  ],
+  "rew": {
+   "exp": 30000,
+   "mesos": 40000,
+   "items": [
+    [
+     "elixir",
+     5
+    ],
+    [
+     "scroll_w10",
+     3
+    ]
+   ],
+   "rank": true
+  },
+  "t": {
+   "start": "A Grand Sage bends the deepest magic. Defeat Elder Stumpgrom again and gather fifteen Ember Cores to bind the last of the old fire.",
+   "prog": "Elder Stumpgrom and fifteen Ember Cores. Bind the flame with a calm mind.",
+   "done": "Calm, precise and unstoppable. Rise, Grand Sage!"
+  }
+ },
+ "q_rank3_archer": {
+  "name": "Trial of the Ranger Lord",
+  "npc": "rowan",
+  "lv": 40,
+  "job": "archer",
+  "atRank": 2,
+  "obj": [
+   {
+    "k": "kill",
+    "m": "boss",
+    "n": 1
+   },
+   {
+    "k": "item",
+    "i": "glow_wing",
+    "n": 15
+   }
+  ],
+  "rew": {
+   "exp": 30000,
+   "mesos": 40000,
+   "items": [
+    [
+     "elixir",
+     5
+    ],
+    [
+     "scroll_w10",
+     3
+    ]
+   ],
+   "rank": true
+  },
+  "t": {
+   "start": "A Ranger Lord leaves nothing standing. Fell Elder Stumpgrom and bring fifteen Glow Wings as proof that you can hunt in the dark.",
+   "prog": "Elder Stumpgrom and fifteen Glow Wings. Aim for the heart of the tree.",
+   "done": "Every shot a promise kept. Rise, Ranger Lord!"
+  }
+ },
+ "q_rank3_thief": {
+  "name": "Trial of the Phantom",
+  "npc": "rowan",
+  "lv": 40,
+  "job": "thief",
+  "atRank": 2,
+  "obj": [
+   {
+    "k": "kill",
+    "m": "boss",
+    "n": 1
+   },
+   {
+    "k": "item",
+    "i": "boar_tusk",
+    "n": 15
+   }
+  ],
+  "rew": {
+   "exp": 30000,
+   "mesos": 40000,
+   "items": [
+    [
+     "elixir",
+     5
+    ],
+    [
+     "scroll_w10",
+     3
+    ]
+   ],
+   "rank": true
+  },
+  "t": {
+   "start": "A Phantom is a rumor that cuts. Bring down Elder Stumpgrom and fifteen Thornboar Tusks, and let no one see how you did it.",
+   "prog": "Elder Stumpgrom and fifteen Boar Tusks. Fade in, strike, fade out.",
+   "done": "No witnesses, no trace, only legend. Rise, Phantom!"
+  }
+ },
+ "q_boss": {
+  "name": "The Elder Stump",
+  "npc": "fern",
+  "lv": 28,
+  "pre": "q_boar",
+  "obj": [
+   {
+    "k": "kill",
+    "m": "boss",
+    "n": 1
+   }
+  ],
+  "rew": {
+   "exp": 25000,
+   "mesos": 30000,
+   "items": [
+    [
+     "elixir",
+     10
+    ],
+    [
+     "scroll_w10",
+     2
+    ]
+   ],
+   "ending": true
+  },
+  "t": {
+   "start": "An ancient tree spirit, Elder Stumpgrom, has awakened beyond Crystal Hollow. Only a seasoned hero can quiet it. Will you go?",
+   "prog": "Elder Stumpgrom waits at the far end of Crystal Hollow. Dodge the shockwaves and root spikes!",
+   "done": "You did it! You quieted the Elder Stump! Lanternwood will sing of this day forever."
+  }
+ }
+}

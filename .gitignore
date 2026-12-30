@@ -1,0 +1,9 @@
+# build temp file (rebuilt by src/build.sh)
+src/game.js
+node_modules/
+package-lock.json
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+tmp/

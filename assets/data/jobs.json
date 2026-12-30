@@ -1,0 +1,110 @@
+{
+ "beginner": {
+  "name": "Beginner",
+  "pri": "str",
+  "sec": "dex",
+  "hp0": 50,
+  "hpl": 12,
+  "mp0": 22,
+  "mpl": 5,
+  "wt": "stick",
+  "mag": false,
+  "col": "#9fb6d6",
+  "ranks": [
+   "Beginner",
+   "Beginner",
+   "Beginner"
+  ]
+ },
+ "warrior": {
+  "name": "Warrior",
+  "pri": "str",
+  "sec": "dex",
+  "hp0": 70,
+  "hpl": 22,
+  "mp0": 20,
+  "mpl": 4,
+  "wt": "sword",
+  "mag": false,
+  "col": "#e0564a",
+  "ranks": [
+   "Warrior",
+   "Champion",
+   "Warlord"
+  ],
+  "blurb": "Frontline fighter. High HP and defense, heavy melee strikes. Main stat: STR."
+ },
+ "mage": {
+  "name": "Mage",
+  "pri": "int",
+  "sec": "luk",
+  "hp0": 38,
+  "hpl": 11,
+  "mp0": 50,
+  "mpl": 16,
+  "wt": "staff",
+  "mag": true,
+  "col": "#7a6be0",
+  "ranks": [
+   "Mage",
+   "Archmage",
+   "Grand Sage"
+  ],
+  "blurb": "Master of elemental magic. Fragile, but blasts groups from afar. Main stat: INT."
+ },
+ "archer": {
+  "name": "Archer",
+  "pri": "dex",
+  "sec": "str",
+  "hp0": 48,
+  "hpl": 15,
+  "mp0": 30,
+  "mpl": 8,
+  "wt": "bow",
+  "mag": false,
+  "col": "#4fb36a",
+  "ranks": [
+   "Archer",
+   "Sharpshooter",
+   "Ranger Lord"
+  ],
+  "blurb": "Long-range hunter with piercing shots and volleys. Main stat: DEX."
+ },
+ "thief": {
+  "name": "Thief",
+  "pri": "luk",
+  "sec": "dex",
+  "hp0": 48,
+  "hpl": 15,
+  "mp0": 30,
+  "mpl": 8,
+  "wt": "claw",
+  "mag": false,
+  "col": "#8a6bb0",
+  "ranks": [
+   "Rogue",
+   "Shadow",
+   "Phantom"
+  ],
+  "blurb": "Fast and tricky. Throws stars, dashes, poisons. Crits a lot. Main stat: LUK."
+ },
+ "devil": {
+  "name": "Devil",
+  "pri": "str",
+  "sec": "int",
+  "hp0": 62,
+  "hpl": 18,
+  "mp0": 34,
+  "mpl": 9,
+  "wt": "scythe",
+  "mag": false,
+  "col": "#d8283f",
+  "dev": true,
+  "ranks": [
+   "Devil Apprentice",
+   "Devil Lord",
+   "Devil Kaiser"
+  ],
+  "blurb": "A dark pact-bearer who wields a scythe, burns with hellfire and pays in blood for power. Dev-only class. Main stat: STR."
+ }
+}

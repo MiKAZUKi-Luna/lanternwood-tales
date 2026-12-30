@@ -1,0 +1,94 @@
+{
+ "fern": {
+  "id": "fern",
+  "name": "Elder Fern",
+  "title": "Village Elder",
+  "look": {
+   "hair": "#e8e8f4",
+   "hs": "long",
+   "skin": "#f7cfa6",
+   "top": "#6a8a6a",
+   "bottom": "#4a5a4a"
+  },
+  "extra": "beard",
+  "icon": "elder"
+ },
+ "pim": {
+  "id": "pim",
+  "name": "Pim",
+  "title": "General Store",
+  "look": {
+   "hair": "#7b4a2a",
+   "hs": "bob",
+   "skin": "#f7cfa6",
+   "top": "#f2b640",
+   "bottom": "#8a5a2a"
+  },
+  "extra": "apron"
+ },
+ "rowan": {
+  "id": "rowan",
+  "name": "Captain Rowan",
+  "title": "Hero Instructor",
+  "look": {
+   "hair": "#2d2430",
+   "hs": "spiky",
+   "skin": "#e8b58a",
+   "top": "#4f6fb5",
+   "bottom": "#3a3f58"
+  },
+  "extra": "cape"
+ },
+ "wren": {
+  "id": "wren",
+  "name": "Ranger Wren",
+  "title": "Grove Scout",
+  "look": {
+   "hair": "#d8503e",
+   "hs": "pony",
+   "skin": "#f7cfa6",
+   "top": "#4f9a5a",
+   "bottom": "#3a5a3a"
+  },
+  "extra": "hood"
+ },
+ "ona": {
+  "id": "ona",
+  "name": "Delver Ona",
+  "title": "Depths Guide",
+  "look": {
+   "hair": "#3a9a9a",
+   "hs": "pony",
+   "skin": "#e8b58a",
+   "top": "#2a5a7a",
+   "bottom": "#2a3a4a"
+  },
+  "extra": "cape"
+ },
+ "moss": {
+  "id": "moss",
+  "name": "Warden Moss",
+  "title": "Den Warden",
+  "look": {
+   "hair": "#5a8a4a",
+   "hs": "long",
+   "skin": "#c9a07a",
+   "top": "#3a6a4a",
+   "bottom": "#2a4a3a"
+  },
+  "extra": "hood"
+ },
+ "gus": {
+  "id": "gus",
+  "name": "Prospector Gus",
+  "title": "Cave Miner",
+  "look": {
+   "hair": "#7b4a2a",
+   "hs": "messy",
+   "skin": "#c98e62",
+   "top": "#c0794a",
+   "bottom": "#5a4a3a"
+  },
+  "extra": "helmet"
+ }
+}

@@ -1,0 +1,1306 @@
+{
+ "sword_0": {
+  "id": "sword_0",
+  "name": "Wooden Sword",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "sword",
+  "tier": 0,
+  "lv": 1,
+  "job": "warrior",
+  "atk": 10,
+  "price": 80,
+  "icon": {
+   "k": "sword",
+   "c": "#b98a4f"
+  }
+ },
+ "staff_0": {
+  "id": "staff_0",
+  "name": "Wooden Staff",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "staff",
+  "tier": 0,
+  "lv": 1,
+  "job": "mage",
+  "atk": 10,
+  "price": 80,
+  "icon": {
+   "k": "staff",
+   "c": "#b98a4f"
+  }
+ },
+ "bow_0": {
+  "id": "bow_0",
+  "name": "Wooden Bow",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "bow",
+  "tier": 0,
+  "lv": 1,
+  "job": "archer",
+  "atk": 10,
+  "price": 80,
+  "icon": {
+   "k": "bow",
+   "c": "#b98a4f"
+  }
+ },
+ "claw_0": {
+  "id": "claw_0",
+  "name": "Wooden Claws",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "claw",
+  "tier": 0,
+  "lv": 1,
+  "job": "thief",
+  "atk": 10,
+  "price": 80,
+  "icon": {
+   "k": "claw",
+   "c": "#b98a4f"
+  }
+ },
+ "scythe_0": {
+  "id": "scythe_0",
+  "name": "Wooden Scythe",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "scythe",
+  "tier": 0,
+  "lv": 1,
+  "job": "devil",
+  "atk": 10,
+  "price": 80,
+  "icon": {
+   "k": "scythe",
+   "c": "#b98a4f"
+  }
+ },
+ "hat_0": {
+  "id": "hat_0",
+  "name": "Wooden Cap",
+  "tab": "equip",
+  "slot": "hat",
+  "tier": 0,
+  "lv": 1,
+  "def": 2,
+  "price": 28,
+  "icon": {
+   "k": "hat",
+   "c": "#b98a4f"
+  }
+ },
+ "arm_0": {
+  "id": "arm_0",
+  "name": "Wooden Tunic",
+  "tab": "equip",
+  "slot": "armor",
+  "tier": 0,
+  "lv": 1,
+  "def": 4,
+  "price": 56,
+  "icon": {
+   "k": "armor",
+   "c": "#b98a4f"
+  }
+ },
+ "sho_0": {
+  "id": "sho_0",
+  "name": "Wooden Boots",
+  "tab": "equip",
+  "slot": "shoes",
+  "tier": 0,
+  "lv": 1,
+  "def": 2,
+  "price": 24,
+  "icon": {
+   "k": "boots",
+   "c": "#b98a4f"
+  }
+ },
+ "ring_0": {
+  "id": "ring_0",
+  "name": "Wooden Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 0,
+  "lv": 1,
+  "atk": 1,
+  "def": 1,
+  "price": 64,
+  "icon": {
+   "k": "ring",
+   "c": "#b98a4f"
+  }
+ },
+ "sword_1": {
+  "id": "sword_1",
+  "name": "Iron Sword",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "sword",
+  "tier": 1,
+  "lv": 8,
+  "job": "warrior",
+  "atk": 22,
+  "price": 520,
+  "icon": {
+   "k": "sword",
+   "c": "#b5c0cc"
+  }
+ },
+ "staff_1": {
+  "id": "staff_1",
+  "name": "Iron Staff",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "staff",
+  "tier": 1,
+  "lv": 8,
+  "job": "mage",
+  "atk": 22,
+  "price": 520,
+  "icon": {
+   "k": "staff",
+   "c": "#b5c0cc"
+  }
+ },
+ "bow_1": {
+  "id": "bow_1",
+  "name": "Iron Bow",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "bow",
+  "tier": 1,
+  "lv": 8,
+  "job": "archer",
+  "atk": 22,
+  "price": 520,
+  "icon": {
+   "k": "bow",
+   "c": "#b5c0cc"
+  }
+ },
+ "claw_1": {
+  "id": "claw_1",
+  "name": "Iron Claws",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "claw",
+  "tier": 1,
+  "lv": 8,
+  "job": "thief",
+  "atk": 22,
+  "price": 520,
+  "icon": {
+   "k": "claw",
+   "c": "#b5c0cc"
+  }
+ },
+ "scythe_1": {
+  "id": "scythe_1",
+  "name": "Iron Scythe",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "scythe",
+  "tier": 1,
+  "lv": 8,
+  "job": "devil",
+  "atk": 22,
+  "price": 520,
+  "icon": {
+   "k": "scythe",
+   "c": "#b5c0cc"
+  }
+ },
+ "hat_1": {
+  "id": "hat_1",
+  "name": "Iron Cap",
+  "tab": "equip",
+  "slot": "hat",
+  "tier": 1,
+  "lv": 8,
+  "def": 6,
+  "price": 182,
+  "icon": {
+   "k": "hat",
+   "c": "#b5c0cc"
+  }
+ },
+ "arm_1": {
+  "id": "arm_1",
+  "name": "Iron Tunic",
+  "tab": "equip",
+  "slot": "armor",
+  "tier": 1,
+  "lv": 8,
+  "def": 12,
+  "price": 364,
+  "icon": {
+   "k": "armor",
+   "c": "#b5c0cc"
+  }
+ },
+ "sho_1": {
+  "id": "sho_1",
+  "name": "Iron Boots",
+  "tab": "equip",
+  "slot": "shoes",
+  "tier": 1,
+  "lv": 8,
+  "def": 5,
+  "price": 156,
+  "icon": {
+   "k": "boots",
+   "c": "#b5c0cc"
+  }
+ },
+ "ring_1": {
+  "id": "ring_1",
+  "name": "Iron Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 1,
+  "lv": 8,
+  "atk": 3,
+  "def": 3,
+  "price": 416,
+  "icon": {
+   "k": "ring",
+   "c": "#b5c0cc"
+  }
+ },
+ "sword_2": {
+  "id": "sword_2",
+  "name": "Moonsteel Sword",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "sword",
+  "tier": 2,
+  "lv": 16,
+  "job": "warrior",
+  "atk": 40,
+  "price": 2200,
+  "icon": {
+   "k": "sword",
+   "c": "#7fb6ff"
+  }
+ },
+ "staff_2": {
+  "id": "staff_2",
+  "name": "Moonsteel Staff",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "staff",
+  "tier": 2,
+  "lv": 16,
+  "job": "mage",
+  "atk": 40,
+  "price": 2200,
+  "icon": {
+   "k": "staff",
+   "c": "#7fb6ff"
+  }
+ },
+ "bow_2": {
+  "id": "bow_2",
+  "name": "Moonsteel Bow",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "bow",
+  "tier": 2,
+  "lv": 16,
+  "job": "archer",
+  "atk": 40,
+  "price": 2200,
+  "icon": {
+   "k": "bow",
+   "c": "#7fb6ff"
+  }
+ },
+ "claw_2": {
+  "id": "claw_2",
+  "name": "Moonsteel Claws",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "claw",
+  "tier": 2,
+  "lv": 16,
+  "job": "thief",
+  "atk": 40,
+  "price": 2200,
+  "icon": {
+   "k": "claw",
+   "c": "#7fb6ff"
+  }
+ },
+ "scythe_2": {
+  "id": "scythe_2",
+  "name": "Moonsteel Scythe",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "scythe",
+  "tier": 2,
+  "lv": 16,
+  "job": "devil",
+  "atk": 40,
+  "price": 2200,
+  "icon": {
+   "k": "scythe",
+   "c": "#7fb6ff"
+  }
+ },
+ "hat_2": {
+  "id": "hat_2",
+  "name": "Moonsteel Cap",
+  "tab": "equip",
+  "slot": "hat",
+  "tier": 2,
+  "lv": 16,
+  "def": 12,
+  "price": 770,
+  "icon": {
+   "k": "hat",
+   "c": "#7fb6ff"
+  }
+ },
+ "arm_2": {
+  "id": "arm_2",
+  "name": "Moonsteel Tunic",
+  "tab": "equip",
+  "slot": "armor",
+  "tier": 2,
+  "lv": 16,
+  "def": 24,
+  "price": 1540,
+  "icon": {
+   "k": "armor",
+   "c": "#7fb6ff"
+  }
+ },
+ "sho_2": {
+  "id": "sho_2",
+  "name": "Moonsteel Boots",
+  "tab": "equip",
+  "slot": "shoes",
+  "tier": 2,
+  "lv": 16,
+  "def": 10,
+  "price": 660,
+  "icon": {
+   "k": "boots",
+   "c": "#7fb6ff"
+  }
+ },
+ "ring_2": {
+  "id": "ring_2",
+  "name": "Moonsteel Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 2,
+  "lv": 16,
+  "atk": 6,
+  "def": 6,
+  "price": 1760,
+  "icon": {
+   "k": "ring",
+   "c": "#7fb6ff"
+  }
+ },
+ "sword_3": {
+  "id": "sword_3",
+  "name": "Crimson Sword",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "sword",
+  "tier": 3,
+  "lv": 24,
+  "job": "warrior",
+  "atk": 64,
+  "price": 7200,
+  "icon": {
+   "k": "sword",
+   "c": "#e0565f"
+  }
+ },
+ "staff_3": {
+  "id": "staff_3",
+  "name": "Crimson Staff",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "staff",
+  "tier": 3,
+  "lv": 24,
+  "job": "mage",
+  "atk": 64,
+  "price": 7200,
+  "icon": {
+   "k": "staff",
+   "c": "#e0565f"
+  }
+ },
+ "bow_3": {
+  "id": "bow_3",
+  "name": "Crimson Bow",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "bow",
+  "tier": 3,
+  "lv": 24,
+  "job": "archer",
+  "atk": 64,
+  "price": 7200,
+  "icon": {
+   "k": "bow",
+   "c": "#e0565f"
+  }
+ },
+ "claw_3": {
+  "id": "claw_3",
+  "name": "Crimson Claws",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "claw",
+  "tier": 3,
+  "lv": 24,
+  "job": "thief",
+  "atk": 64,
+  "price": 7200,
+  "icon": {
+   "k": "claw",
+   "c": "#e0565f"
+  }
+ },
+ "scythe_3": {
+  "id": "scythe_3",
+  "name": "Crimson Scythe",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "scythe",
+  "tier": 3,
+  "lv": 24,
+  "job": "devil",
+  "atk": 64,
+  "price": 7200,
+  "icon": {
+   "k": "scythe",
+   "c": "#e0565f"
+  }
+ },
+ "hat_3": {
+  "id": "hat_3",
+  "name": "Crimson Cap",
+  "tab": "equip",
+  "slot": "hat",
+  "tier": 3,
+  "lv": 24,
+  "def": 20,
+  "price": 2520,
+  "icon": {
+   "k": "hat",
+   "c": "#e0565f"
+  }
+ },
+ "arm_3": {
+  "id": "arm_3",
+  "name": "Crimson Tunic",
+  "tab": "equip",
+  "slot": "armor",
+  "tier": 3,
+  "lv": 24,
+  "def": 40,
+  "price": 5040,
+  "icon": {
+   "k": "armor",
+   "c": "#e0565f"
+  }
+ },
+ "sho_3": {
+  "id": "sho_3",
+  "name": "Crimson Boots",
+  "tab": "equip",
+  "slot": "shoes",
+  "tier": 3,
+  "lv": 24,
+  "def": 17,
+  "price": 2160,
+  "icon": {
+   "k": "boots",
+   "c": "#e0565f"
+  }
+ },
+ "ring_3": {
+  "id": "ring_3",
+  "name": "Crimson Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 3,
+  "lv": 24,
+  "atk": 10,
+  "def": 10,
+  "price": 5760,
+  "icon": {
+   "k": "ring",
+   "c": "#e0565f"
+  }
+ },
+ "sword_4": {
+  "id": "sword_4",
+  "name": "Sunforged Sword",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "sword",
+  "tier": 4,
+  "lv": 32,
+  "job": "warrior",
+  "atk": 98,
+  "price": 20000,
+  "icon": {
+   "k": "sword",
+   "c": "#ffcc4a"
+  }
+ },
+ "staff_4": {
+  "id": "staff_4",
+  "name": "Sunforged Staff",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "staff",
+  "tier": 4,
+  "lv": 32,
+  "job": "mage",
+  "atk": 98,
+  "price": 20000,
+  "icon": {
+   "k": "staff",
+   "c": "#ffcc4a"
+  }
+ },
+ "bow_4": {
+  "id": "bow_4",
+  "name": "Sunforged Bow",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "bow",
+  "tier": 4,
+  "lv": 32,
+  "job": "archer",
+  "atk": 98,
+  "price": 20000,
+  "icon": {
+   "k": "bow",
+   "c": "#ffcc4a"
+  }
+ },
+ "claw_4": {
+  "id": "claw_4",
+  "name": "Sunforged Claws",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "claw",
+  "tier": 4,
+  "lv": 32,
+  "job": "thief",
+  "atk": 98,
+  "price": 20000,
+  "icon": {
+   "k": "claw",
+   "c": "#ffcc4a"
+  }
+ },
+ "scythe_4": {
+  "id": "scythe_4",
+  "name": "Sunforged Scythe",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "scythe",
+  "tier": 4,
+  "lv": 32,
+  "job": "devil",
+  "atk": 98,
+  "price": 20000,
+  "icon": {
+   "k": "scythe",
+   "c": "#ffcc4a"
+  }
+ },
+ "hat_4": {
+  "id": "hat_4",
+  "name": "Sunforged Cap",
+  "tab": "equip",
+  "slot": "hat",
+  "tier": 4,
+  "lv": 32,
+  "def": 30,
+  "price": 7000,
+  "icon": {
+   "k": "hat",
+   "c": "#ffcc4a"
+  }
+ },
+ "arm_4": {
+  "id": "arm_4",
+  "name": "Sunforged Tunic",
+  "tab": "equip",
+  "slot": "armor",
+  "tier": 4,
+  "lv": 32,
+  "def": 60,
+  "price": 14000,
+  "icon": {
+   "k": "armor",
+   "c": "#ffcc4a"
+  }
+ },
+ "sho_4": {
+  "id": "sho_4",
+  "name": "Sunforged Boots",
+  "tab": "equip",
+  "slot": "shoes",
+  "tier": 4,
+  "lv": 32,
+  "def": 26,
+  "price": 6000,
+  "icon": {
+   "k": "boots",
+   "c": "#ffcc4a"
+  }
+ },
+ "ring_4": {
+  "id": "ring_4",
+  "name": "Sunforged Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 4,
+  "lv": 32,
+  "atk": 15,
+  "def": 15,
+  "price": 16000,
+  "icon": {
+   "k": "ring",
+   "c": "#ffcc4a"
+  }
+ },
+ "sword_5": {
+  "id": "sword_5",
+  "name": "Starforged Sword",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "sword",
+  "tier": 5,
+  "lv": 40,
+  "job": "warrior",
+  "atk": 140,
+  "price": 56000,
+  "icon": {
+   "k": "sword",
+   "c": "#b48cff"
+  }
+ },
+ "staff_5": {
+  "id": "staff_5",
+  "name": "Starforged Staff",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "staff",
+  "tier": 5,
+  "lv": 40,
+  "job": "mage",
+  "atk": 140,
+  "price": 56000,
+  "icon": {
+   "k": "staff",
+   "c": "#b48cff"
+  }
+ },
+ "bow_5": {
+  "id": "bow_5",
+  "name": "Starforged Bow",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "bow",
+  "tier": 5,
+  "lv": 40,
+  "job": "archer",
+  "atk": 140,
+  "price": 56000,
+  "icon": {
+   "k": "bow",
+   "c": "#b48cff"
+  }
+ },
+ "claw_5": {
+  "id": "claw_5",
+  "name": "Starforged Claws",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "claw",
+  "tier": 5,
+  "lv": 40,
+  "job": "thief",
+  "atk": 140,
+  "price": 56000,
+  "icon": {
+   "k": "claw",
+   "c": "#b48cff"
+  }
+ },
+ "scythe_5": {
+  "id": "scythe_5",
+  "name": "Starforged Scythe",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "scythe",
+  "tier": 5,
+  "lv": 40,
+  "job": "devil",
+  "atk": 140,
+  "price": 56000,
+  "icon": {
+   "k": "scythe",
+   "c": "#b48cff"
+  }
+ },
+ "hat_5": {
+  "id": "hat_5",
+  "name": "Starforged Cap",
+  "tab": "equip",
+  "slot": "hat",
+  "tier": 5,
+  "lv": 40,
+  "def": 42,
+  "price": 19600,
+  "icon": {
+   "k": "hat",
+   "c": "#b48cff"
+  }
+ },
+ "arm_5": {
+  "id": "arm_5",
+  "name": "Starforged Tunic",
+  "tab": "equip",
+  "slot": "armor",
+  "tier": 5,
+  "lv": 40,
+  "def": 82,
+  "price": 39200,
+  "icon": {
+   "k": "armor",
+   "c": "#b48cff"
+  }
+ },
+ "sho_5": {
+  "id": "sho_5",
+  "name": "Starforged Boots",
+  "tab": "equip",
+  "slot": "shoes",
+  "tier": 5,
+  "lv": 40,
+  "def": 36,
+  "price": 16800,
+  "icon": {
+   "k": "boots",
+   "c": "#b48cff"
+  }
+ },
+ "ring_5": {
+  "id": "ring_5",
+  "name": "Starforged Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 5,
+  "lv": 40,
+  "atk": 21,
+  "def": 21,
+  "price": 44800,
+  "icon": {
+   "k": "ring",
+   "c": "#b48cff"
+  }
+ },
+ "sword_6": {
+  "id": "sword_6",
+  "name": "Eclipse Sword",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "sword",
+  "tier": 6,
+  "lv": 50,
+  "job": "warrior",
+  "atk": 190,
+  "price": 140000,
+  "icon": {
+   "k": "sword",
+   "c": "#ff6ad0"
+  }
+ },
+ "staff_6": {
+  "id": "staff_6",
+  "name": "Eclipse Staff",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "staff",
+  "tier": 6,
+  "lv": 50,
+  "job": "mage",
+  "atk": 190,
+  "price": 140000,
+  "icon": {
+   "k": "staff",
+   "c": "#ff6ad0"
+  }
+ },
+ "bow_6": {
+  "id": "bow_6",
+  "name": "Eclipse Bow",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "bow",
+  "tier": 6,
+  "lv": 50,
+  "job": "archer",
+  "atk": 190,
+  "price": 140000,
+  "icon": {
+   "k": "bow",
+   "c": "#ff6ad0"
+  }
+ },
+ "claw_6": {
+  "id": "claw_6",
+  "name": "Eclipse Claws",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "claw",
+  "tier": 6,
+  "lv": 50,
+  "job": "thief",
+  "atk": 190,
+  "price": 140000,
+  "icon": {
+   "k": "claw",
+   "c": "#ff6ad0"
+  }
+ },
+ "scythe_6": {
+  "id": "scythe_6",
+  "name": "Eclipse Scythe",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "scythe",
+  "tier": 6,
+  "lv": 50,
+  "job": "devil",
+  "atk": 190,
+  "price": 140000,
+  "icon": {
+   "k": "scythe",
+   "c": "#ff6ad0"
+  }
+ },
+ "hat_6": {
+  "id": "hat_6",
+  "name": "Eclipse Cap",
+  "tab": "equip",
+  "slot": "hat",
+  "tier": 6,
+  "lv": 50,
+  "def": 56,
+  "price": 49000,
+  "icon": {
+   "k": "hat",
+   "c": "#ff6ad0"
+  }
+ },
+ "arm_6": {
+  "id": "arm_6",
+  "name": "Eclipse Tunic",
+  "tab": "equip",
+  "slot": "armor",
+  "tier": 6,
+  "lv": 50,
+  "def": 110,
+  "price": 98000,
+  "icon": {
+   "k": "armor",
+   "c": "#ff6ad0"
+  }
+ },
+ "sho_6": {
+  "id": "sho_6",
+  "name": "Eclipse Boots",
+  "tab": "equip",
+  "slot": "shoes",
+  "tier": 6,
+  "lv": 50,
+  "def": 48,
+  "price": 42000,
+  "icon": {
+   "k": "boots",
+   "c": "#ff6ad0"
+  }
+ },
+ "ring_6": {
+  "id": "ring_6",
+  "name": "Eclipse Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 6,
+  "lv": 50,
+  "atk": 28,
+  "def": 28,
+  "price": 112000,
+  "icon": {
+   "k": "ring",
+   "c": "#ff6ad0"
+  }
+ },
+ "stick_0": {
+  "id": "stick_0",
+  "name": "Wooden Stick",
+  "tab": "equip",
+  "slot": "weapon",
+  "wt": "stick",
+  "tier": 0,
+  "lv": 1,
+  "job": "beginner",
+  "atk": 10,
+  "price": 10,
+  "icon": {
+   "k": "stick",
+   "c": "#b98a4f"
+  }
+ },
+ "potion_r": {
+  "id": "potion_r",
+  "name": "Red Potion",
+  "tab": "use",
+  "qty": 100,
+  "hp": 60,
+  "price": 15,
+  "desc": "Restores 60 HP.",
+  "icon": {
+   "k": "potion",
+   "c": "#e8485a"
+  }
+ },
+ "potion_o": {
+  "id": "potion_o",
+  "name": "Orange Potion",
+  "tab": "use",
+  "qty": 100,
+  "hp": 200,
+  "price": 55,
+  "desc": "Restores 200 HP.",
+  "icon": {
+   "k": "potion",
+   "c": "#f59a3a"
+  }
+ },
+ "potion_w": {
+  "id": "potion_w",
+  "name": "White Potion",
+  "tab": "use",
+  "qty": 100,
+  "hp": 520,
+  "price": 190,
+  "desc": "Restores 520 HP.",
+  "icon": {
+   "k": "potion",
+   "c": "#f4f0ff"
+  }
+ },
+ "potion_b": {
+  "id": "potion_b",
+  "name": "Blue Potion",
+  "tab": "use",
+  "qty": 100,
+  "mp": 60,
+  "price": 20,
+  "desc": "Restores 60 MP.",
+  "icon": {
+   "k": "potion",
+   "c": "#4a8fe8"
+  }
+ },
+ "potion_m": {
+  "id": "potion_m",
+  "name": "Mana Elixir",
+  "tab": "use",
+  "qty": 100,
+  "mp": 240,
+  "price": 85,
+  "desc": "Restores 240 MP.",
+  "icon": {
+   "k": "potion",
+   "c": "#7ad0ff"
+  }
+ },
+ "elixir": {
+  "id": "elixir",
+  "name": "Elixir",
+  "tab": "use",
+  "qty": 100,
+  "hpPct": 0.5,
+  "mpPct": 0.5,
+  "price": 420,
+  "desc": "Restores 50% HP and MP.",
+  "icon": {
+   "k": "potion",
+   "c": "#b46ae8"
+  }
+ },
+ "scroll_w": {
+  "id": "scroll_w",
+  "name": "Weapon ATK Scroll 60%",
+  "tab": "use",
+  "qty": 100,
+  "scroll": "weapon",
+  "rate": 0.6,
+  "bonus": 3,
+  "price": 600,
+  "desc": "60% chance: +3 ATK on a weapon. Uses one upgrade slot.",
+  "icon": {
+   "k": "scroll",
+   "c": "#ff8a4a"
+  }
+ },
+ "scroll_a": {
+  "id": "scroll_a",
+  "name": "Armor DEF Scroll 60%",
+  "tab": "use",
+  "qty": 100,
+  "scroll": "armor",
+  "rate": 0.6,
+  "bonus": 3,
+  "price": 500,
+  "desc": "60% chance: +3 DEF on armor, cap or boots. Uses one upgrade slot.",
+  "icon": {
+   "k": "scroll",
+   "c": "#5ab0ff"
+  }
+ },
+ "scroll_w10": {
+  "id": "scroll_w10",
+  "name": "Weapon ATK Scroll 10%",
+  "tab": "use",
+  "qty": 100,
+  "scroll": "weapon",
+  "rate": 0.1,
+  "bonus": 9,
+  "price": 900,
+  "desc": "10% chance: +9 ATK on a weapon. Uses one upgrade slot.",
+  "icon": {
+   "k": "scroll",
+   "c": "#ff4a6a"
+  }
+ },
+ "homeward": {
+  "id": "homeward",
+  "name": "Homeward Scroll",
+  "tab": "use",
+  "qty": 100,
+  "home": true,
+  "price": 120,
+  "desc": "Instantly returns you to Lanternwood Village.",
+  "icon": {
+   "k": "scroll",
+   "c": "#c8e86a"
+  }
+ },
+ "snail_shell": {
+  "id": "snail_shell",
+  "name": "Snail Shell",
+  "tab": "etc",
+  "qty": 100,
+  "price": 4,
+  "desc": "A tiny spiral shell.",
+  "icon": {
+   "k": "shell",
+   "c": "#e8a85a"
+  }
+ },
+ "gel_drop": {
+  "id": "gel_drop",
+  "name": "Gel Drop",
+  "tab": "etc",
+  "qty": 100,
+  "price": 9,
+  "desc": "Wobbly and cool to the touch.",
+  "icon": {
+   "k": "blob",
+   "c": "#6ac8ff"
+  }
+ },
+ "sprout_leaf": {
+  "id": "sprout_leaf",
+  "name": "Sprout Leaf",
+  "tab": "etc",
+  "qty": 100,
+  "price": 16,
+  "desc": "Smells like fresh rain.",
+  "icon": {
+   "k": "leaf",
+   "c": "#6ad05a"
+  }
+ },
+ "stump_bark": {
+  "id": "stump_bark",
+  "name": "Stump Bark",
+  "tab": "etc",
+  "qty": 100,
+  "price": 40,
+  "desc": "Rough, thick bark.",
+  "icon": {
+   "k": "bark",
+   "c": "#a8703c"
+  }
+ },
+ "moth_dust": {
+  "id": "moth_dust",
+  "name": "Moth Dust",
+  "tab": "etc",
+  "qty": 100,
+  "price": 46,
+  "desc": "Glittering scales.",
+  "icon": {
+   "k": "dust",
+   "c": "#d9a8ff"
+  }
+ },
+ "boar_tusk": {
+  "id": "boar_tusk",
+  "name": "Boar Tusk",
+  "tab": "etc",
+  "qty": 100,
+  "price": 80,
+  "desc": "Sharp and curved.",
+  "icon": {
+   "k": "tusk",
+   "c": "#f4ecd0"
+  }
+ },
+ "glow_wing": {
+  "id": "glow_wing",
+  "name": "Glow Wing",
+  "tab": "etc",
+  "qty": 100,
+  "price": 130,
+  "desc": "Faintly luminous.",
+  "icon": {
+   "k": "wing",
+   "c": "#7ae8ff"
+  }
+ },
+ "crystal_shard": {
+  "id": "crystal_shard",
+  "name": "Crystal Shard",
+  "tab": "etc",
+  "qty": 100,
+  "price": 160,
+  "desc": "Hums quietly.",
+  "icon": {
+   "k": "crystal",
+   "c": "#9a8cff"
+  }
+ },
+ "ember_core": {
+  "id": "ember_core",
+  "name": "Ember Core",
+  "tab": "etc",
+  "qty": 100,
+  "price": 210,
+  "desc": "Warm to hold.",
+  "icon": {
+   "k": "ember",
+   "c": "#ff8a3a"
+  }
+ },
+ "root_heart": {
+  "id": "root_heart",
+  "name": "Heartwood Core",
+  "tab": "etc",
+  "qty": 100,
+  "price": 3000,
+  "desc": "The pulsing heart of an ancient tree.",
+  "icon": {
+   "k": "heart",
+   "c": "#7fe05a"
+  }
+ },
+ "den_seal": {
+  "id": "den_seal",
+  "name": "Warden Seal",
+  "tab": "etc",
+  "qty": 100,
+  "price": 500,
+  "desc": "A token earned in the Elder's Den. Trade it to Warden Moss.",
+  "icon": {
+   "k": "heart",
+   "c": "#ffcf5a"
+  }
+ },
+ "ring_den1": {
+  "id": "ring_den1",
+  "name": "Warden's Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 5,
+  "lv": 30,
+  "atk": 18,
+  "def": 18,
+  "price": 4000,
+  "icon": {
+   "k": "ring",
+   "c": "#7be3a0"
+  }
+ },
+ "ring_den2": {
+  "id": "ring_den2",
+  "name": "Awakened Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 5,
+  "lv": 30,
+  "atk": 23,
+  "def": 23,
+  "price": 4000,
+  "icon": {
+   "k": "ring",
+   "c": "#7fc4ff"
+  }
+ },
+ "ring_den3": {
+  "id": "ring_den3",
+  "name": "Ancient Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 5,
+  "lv": 30,
+  "atk": 29,
+  "def": 29,
+  "price": 4000,
+  "icon": {
+   "k": "ring",
+   "c": "#ff9a4a"
+  }
+ },
+ "ring_den4": {
+  "id": "ring_den4",
+  "name": "Mythic Ring",
+  "tab": "equip",
+  "slot": "ring",
+  "tier": 5,
+  "lv": 30,
+  "atk": 36,
+  "def": 36,
+  "price": 4000,
+  "icon": {
+   "k": "ring",
+   "c": "#e06aff"
+  }
+ }
+}
